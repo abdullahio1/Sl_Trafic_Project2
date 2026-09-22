@@ -1,0 +1,11 @@
+myvenv/
+__pycache__/
+*.py[cod]
+.env
+.cache/
+
+weather_test.ipynb
+
+.vscode/
+
+.cache.sqlite
